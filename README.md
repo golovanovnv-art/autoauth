@@ -1,15 +1,13 @@
 # AutoAuth
 
-Universal credential autofill for Chrome and Edge, by Nikpole.
+Free browser extension for user-selected credential autofill. Developed by Nikpole.
 
-[Русский](README_RU.md) · [Support development](https://boosty.to/nikpole)
+[Русский](README_RU.md) · [Support](https://boosty.to/nikpole)
 
-## Project status
+## Status
 
-Experimental project, previously Camera Login. Public release pending testing. HTML form autofill and user-selected credentials are the core design; HTTP Basic/Digest support is planned.
+Public release in preparation. Chrome and Firefox are the initial targets. This repository is for distribution and documentation, not development source code.
 
-## Security
+Credentials are stored locally; local storage is not necessarily encrypted. No cloud account is required.
 
-Use only on systems you are authorized to access. Never publish credentials or export files. See [SECURITY.md](SECURITY.md).
-
-MIT license.
+© 2026 Nikpole. All rights reserved. Distribution terms will accompany the release.
