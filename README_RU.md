@@ -1,4 +1,9 @@
-# AutoAuth
+<p align="center"><img src="assets/logo.svg" width="112" alt="AutoAuth"></p>
+
+<h1 align="center">AutoAuth</h1>
+<p align="center">Один клик. Любая авторизация.</p>
+
+<p align="center">Freeware · Local storage · No ads</p>
 
 Бесплатное расширение для заполнения данных авторизации по выбору пользователя. Автор: Nikpole.
 
