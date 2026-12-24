@@ -28,3 +28,9 @@ Credentials are stored locally; local storage is not necessarily encrypted. No c
 See [installation guide](INSTALL.md). Releases will appear on the [Releases page](https://github.com/golovanovnv-art/autoauth/releases). v0.9.1 is a planned public beta; Chrome core authentication tested, Firefox and import/export regression checks pending.
 
 [License](LICENSE) · [Privacy draft](PRIVACY.md)
+
+## Support development
+
+AutoAuth is free for personal and business use. Donations are entirely optional and do not unlock features or affect access to updates.
+
+[Support Nikpole on Boosty](https://boosty.to/nikpole)
