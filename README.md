@@ -7,7 +7,7 @@
 
 Free browser extension for user-selected credential autofill. Developed by Nikpole.
 
-[Русский](README_RU.md) · [Support](https://boosty.to/nikpole)
+[Русский](README_RU.md) · [Support](https://boosty.to/nikpole/donate)
 
 ## Status
 
@@ -33,4 +33,4 @@ See [installation guide](INSTALL.md). Releases will appear on the [Releases page
 
 AutoAuth is free for personal and business use. Donations are entirely optional and do not unlock features or affect access to updates.
 
-[Support Nikpole on Boosty](https://boosty.to/nikpole)
+[Support Nikpole on Boosty](https://boosty.to/nikpole/donate)
