@@ -1,4 +1,9 @@
-# AutoAuth
+<p align="center"><img src="assets/logo.svg" width="112" alt="AutoAuth"></p>
+
+<h1 align="center">AutoAuth</h1>
+<p align="center">One click. Any login.</p>
+
+<p align="center">Freeware · Local storage · No ads</p>
 
 Free browser extension for user-selected credential autofill. Developed by Nikpole.
 
