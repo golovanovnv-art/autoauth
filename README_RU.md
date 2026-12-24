@@ -9,11 +9,22 @@
 
 [English](README.md) · [Поддержать автора](https://boosty.to/nikpole/donate)
 
-Публичный релиз готовится. Первые целевые браузеры — Chrome и Firefox. Репозиторий предназначен для распространения и документации, а не публикации исходников разработки.
+## Скачать AutoAuth
 
-Данные хранятся локально; локальное хранение не означает шифрование. Облачная учётная запись не требуется.
+**v0.9.2 — Public Beta**
 
-© 2026 Nikpole. Все права защищены. Условия распространения будут приложены к релизу.
+[![Chromium](https://img.shields.io/badge/Скачать-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-chromium-v0.9.2.zip)
+[![Firefox](https://img.shields.io/badge/Скачать-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-firefox-v0.9.2.zip)
+
+[Инструкция по установке](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.2)
+
+Ручная установка бета-версии. Firefox: временная установка до перезапуска.
+
+Репозиторий предназначен для распространения и документации.
+
+Данные хранятся локально; локальное хранилище не шифруется AutoAuth. Облачная учётная запись не требуется.
+
+© 2026 Nikpole. Все права защищены. Условия распространения — в LICENSE.
 
 ## Возможности
 
@@ -23,7 +34,7 @@
 
 ## Установка
 
-[Инструкция](INSTALL.md). Готовые выпуски появятся в [Releases](https://github.com/golovanovnv-art/autoauth/releases). v0.9.1 готовится как публичная бета: основная авторизация Chrome проверена, проверка Firefox и повторные тесты импорта/экспорта предстоят.
+[Пошаговая инструкция](INSTALL.md).
 
 [Лицензия](LICENSE) · [Проект политики конфиденциальности](PRIVACY_RU.md)
 
