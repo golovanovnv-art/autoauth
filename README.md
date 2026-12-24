@@ -9,13 +9,22 @@ Free browser extension for user-selected credential autofill. Developed by Nikpo
 
 [Русский](README_RU.md) · [Support](https://boosty.to/nikpole/donate)
 
-## Status
+## Download AutoAuth
 
-Public release in preparation. Chrome and Firefox are the initial targets. This repository is for distribution and documentation, not development source code.
+**v0.9.2 — Public Beta**
 
-Credentials are stored locally; local storage is not necessarily encrypted. No cloud account is required.
+[![Chromium](https://img.shields.io/badge/Download-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-chromium-v0.9.2.zip)
+[![Firefox](https://img.shields.io/badge/Download-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-firefox-v0.9.2.zip)
 
-© 2026 Nikpole. All rights reserved. Distribution terms will accompany the release.
+[Installation guide](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.2)
+
+Manual beta installation. Firefox: temporary installation until restart.
+
+This repository is for distribution and documentation.
+
+Credentials are stored locally; local storage is not encrypted by AutoAuth. No cloud account is required.
+
+© 2026 Nikpole. All rights reserved. See LICENSE for distribution terms.
 
 ## Features
 
@@ -25,7 +34,7 @@ Credentials are stored locally; local storage is not necessarily encrypted. No c
 
 ## Installation
 
-See [installation guide](INSTALL.md). Releases will appear on the [Releases page](https://github.com/golovanovnv-art/autoauth/releases). v0.9.1 is a planned public beta; Chrome core authentication tested, Firefox and import/export regression checks pending.
+[Step-by-step guide](INSTALL.md).
 
 [License](LICENSE) · [Privacy draft](PRIVACY.md)
 
