@@ -20,7 +20,42 @@
 
 Не удаляйте и не перемещайте папку. Автоматические обновления при такой установке не предусмотрены.
 
-Для Opera используйте opera://extensions/. Для Edge — edge://extensions/, для Brave — brave://extensions/. Совместимость Edge и Brave пока не подтверждена.
+### Opera, Opera GX, Microsoft Edge, Brave, Vivaldi и Chromium
+
+Для каждого из этих настольных браузеров используется один и тот же Chromium ZIP.
+
+| Браузер | Адрес страницы расширений | Кнопка установки |
+| --- | --- | --- |
+| Opera / Opera GX | `opera://extensions/` | Загрузить распакованное расширение |
+| Microsoft Edge | `edge://extensions/` | Загрузить распакованное |
+| Brave | `brave://extensions/` | Load unpacked |
+| Vivaldi | `vivaldi://extensions/` | Load unpacked |
+| Chromium | `chrome://extensions/` | Load unpacked |
+
+1. Скачайте Chromium ZIP и распакуйте в постоянную папку.
+2. Откройте адрес из таблицы в выбранном браузере.
+3. Включите режим разработчика (Developer mode).
+4. Нажмите кнопку загрузки распакованного расширения и выберите папку с manifest.json.
+5. Убедитесь, что AutoAuth включён, и закрепите значок через меню расширений, если доступно.
+
+В Edge переключатель режима разработчика может находиться слева; в Opera и Vivaldi — в верхней части страницы. Названия кнопок зависят от языка и версии браузера.
+
+Opera проверялась на предыдущей версии AutoAuth. Совместимость 0.9.2 с Opera GX, Edge, Brave, Vivaldi и отдельным Chromium пока не подтверждена. Используйте актуальный браузер с поддержкой необходимых API Manifest V3.
+
+### Яндекс Браузер
+
+Рекомендуемый путь — установка из Chrome Web Store или Opera Add-ons после публикации AutoAuth. Откройте меню → Расширения → каталог расширений и найдите AutoAuth от Nikpole. Текущий ZIP не является готовым CRX3-пакетом; ручная установка и совместимость не подтверждены.
+
+### Safari и мобильные браузеры
+
+Отдельной сборки Safari нет. Мобильные браузеры не тестировались; настольные ZIP не следует считать официально поддерживаемыми мобильными сборками.
+
+### Документация браузеров
+
+- [Opera](https://help.opera.com/en/extensions/testing/)
+- [Vivaldi](https://help.vivaldi.com/desktop/appearance-customization/extensions/)
+- [Яндекс Браузер](https://yandex.com/support/browser/en/personalization/extension.html)
+
 
 ### Firefox (140 и новее)
 
@@ -60,7 +95,42 @@
 
 Keep the folder in place. Manual installations do not update automatically.
 
-For Opera use opera://extensions/, for Edge use edge://extensions/, and for Brave use brave://extensions/. Edge and Brave compatibility has not been verified.
+### Opera, Opera GX, Microsoft Edge, Brave, Vivaldi and Chromium
+
+Use the same Chromium ZIP for these desktop browsers.
+
+| Browser | Extensions page | Install button |
+| --- | --- | --- |
+| Opera / Opera GX | `opera://extensions/` | Load unpacked extension |
+| Microsoft Edge | `edge://extensions/` | Load unpacked |
+| Brave | `brave://extensions/` | Load unpacked |
+| Vivaldi | `vivaldi://extensions/` | Load unpacked |
+| Chromium | `chrome://extensions/` | Load unpacked |
+
+1. Download and extract the Chromium ZIP to a permanent folder.
+2. Open the extensions page listed above.
+3. Enable Developer mode.
+4. Click the unpacked installation button and select the folder containing manifest.json.
+5. Ensure AutoAuth is enabled and pin its icon if available.
+
+In Edge the developer toggle may be in the sidebar; in Opera and Vivaldi it is typically near the top. Labels may vary by version and language.
+
+Opera was tested with an earlier AutoAuth version. AutoAuth 0.9.2 compatibility with Opera GX, Edge, Brave, Vivaldi and standalone Chromium has not been verified. Use an up-to-date browser with the required Manifest V3 APIs.
+
+### Yandex Browser
+
+Prefer installation from Chrome Web Store or Opera Add-ons once AutoAuth is published there. Open Menu → Extensions → extension catalog and look for AutoAuth by Nikpole. The current ZIP is not a ready-to-install CRX3 package; manual installation and compatibility remain unverified.
+
+### Safari and mobile browsers
+
+No Safari build is available. Mobile browsers have not been tested; desktop ZIPs are not officially supported mobile builds.
+
+### Browser documentation
+
+- [Opera](https://help.opera.com/en/extensions/testing/)
+- [Vivaldi](https://help.vivaldi.com/desktop/appearance-customization/extensions/)
+- [Yandex Browser](https://yandex.com/support/browser/en/personalization/extension.html)
+
 
 ### Firefox (140 or later)
 
