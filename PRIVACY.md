@@ -1,5 +1,13 @@
-# AutoAuth privacy policy — pre-release draft
+# AutoAuth privacy policy — release candidate 0.9.2
 
-AutoAuth is designed to store credentials and settings locally in the browser, without a cloud account or telemetry. Local storage is not encrypted by AutoAuth. Credentials are supplied to the selected destination when the user requests autofill or authentication. Unencrypted HTTP may expose credentials in transit. Exported files may contain sensitive data; protect them and delete unwanted copies. Users can delete accounts in the extension and remove local extension data through their browser. External links and optional update checks may contact GitHub or Boosty, whose own privacy policies apply; credentials must not be sent to these services. Report privacy concerns through the public repository without including passwords or exports.
+AutoAuth by Nikpole stores account names, usernames, passwords, groups, favorites and preferences in browser-local extension storage. No AutoAuth cloud account, analytics or advertising service is used. Local storage is not encrypted by AutoAuth.
 
-This draft describes intended behavior and must be verified against the release build before publication as a final policy.
+The extension detects potential login fields on HTTP/HTTPS pages locally. On explicit account selection and confirmation it fills login fields or responds to a pending top-level HTTP authentication challenge. Websites can read filled fields; HTTP may expose credentials in transit. AutoAuth does not submit ordinary HTML forms itself.
+
+Manual clipboard actions copy credentials to the system clipboard. Export creates a local JSON file, optionally encrypted using AES-GCM with a password-derived key. Unprotected exports contain plaintext credentials. Imports are processed locally. Delete accounts in the extension or remove extension data through the browser; exported files and clipboard contents must be managed separately.
+
+An explicit version check contacts the public GitHub API without sending saved accounts. GitHub receives ordinary connection metadata. External GitHub and Boosty links open their respective services, which have separate privacy policies. Donations are optional and do not unlock functionality.
+
+Contact: https://github.com/golovanovnv-art/autoauth/issues — never include passwords or export files in reports.
+
+This candidate policy reflects static source review; final browser testing remains pending.
