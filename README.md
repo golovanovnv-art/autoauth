@@ -16,3 +16,15 @@ Public release in preparation. Chrome and Firefox are the initial targets. This 
 Credentials are stored locally; local storage is not necessarily encrypted. No cloud account is required.
 
 © 2026 Nikpole. All rights reserved. Distribution terms will accompany the release.
+
+## Features
+
+- User-selected HTML autofill and HTTP authentication.
+- Local accounts, groups, favorites and search.
+- Import/export and Russian/English interface.
+
+## Installation
+
+See [installation guide](INSTALL.md). Releases will appear on the [Releases page](https://github.com/golovanovnv-art/autoauth/releases). v0.9.1 is a planned public beta; Chrome core authentication tested, Firefox and import/export regression checks pending.
+
+[License](LICENSE) · [Privacy draft](PRIVACY.md)
