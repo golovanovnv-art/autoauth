@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.zip
+*.exe
+.env
+.env.*
+*credentials*.json
+*export*.json
+*vault*.json
+*.pem
