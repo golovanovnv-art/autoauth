@@ -8,7 +8,9 @@
 
 Бесплатное расширение для сайтов, IP-камер и сетевых устройств.
 
-<a href="README.md"><img src="https://img.shields.io/badge/English-64748B?style=for-the-badge" alt="English"></a> <a href="README_RU.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-4A65DB?style=for-the-badge" alt="Русский"></a>
+<p align="center">
+<a href="readme/README.zh-CN.md">简体中文</a> · <a href="readme/README.zh-TW.md">繁體中文</a> · <a href="readme/README.es.md">Español</a> · <a href="readme/README.de.md">Deutsch</a> · <a href="readme/README.ja.md">日本語</a> · <a href="readme/README.ko.md">한국어</a> · <a href="readme/README.fr.md">Français</a> · <a href="readme/README.tr.md">Türkçe</a> · <a href="readme/README.pt-BR.md">Português (Brasil)</a> · <a href="readme/README.uk.md">Українська</a> · <a href="readme/README.ar.md">العربية</a> · <a href="README.md">English</a> · <b>Русский</b>
+</p>
 
 [![Version](https://img.shields.io/github/v/release/golovanovnv-art/autoauth?include_prereleases&sort=semver&color=4A65DB)](https://github.com/golovanovnv-art/autoauth/releases)
 [![Downloads](https://img.shields.io/github/downloads/golovanovnv-art/autoauth/total?color=4A65DB)](https://github.com/golovanovnv-art/autoauth/releases)
