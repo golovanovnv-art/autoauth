@@ -11,14 +11,14 @@ Free browser extension for user-selected credential autofill. Developed by Nikpo
 
 ## Download AutoAuth
 
-**v0.9.2 — Public Beta**
+**v0.9.3 — Public Beta**
 
-[![Chromium](https://img.shields.io/badge/Download-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-chromium-v0.9.2.zip)
-[![Firefox](https://img.shields.io/badge/Download-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-firefox-v0.9.2.zip)
+[![Chromium](https://img.shields.io/badge/Download-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip)
+[![Firefox](https://img.shields.io/badge/Download-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip)
 
-[Installation guide](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.2)
+[Installation guide](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.3)
 
-Manual beta installation. Firefox: temporary installation until restart.
+Manual beta installation. One-click autofill without an extra confirmation. Browser regression testing is incomplete. Firefox: temporary installation until restart.
 
 This repository is for distribution and documentation.
 
