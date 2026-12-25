@@ -11,14 +11,14 @@
 
 ## Скачать AutoAuth
 
-**v0.9.2 — Public Beta**
+**v0.9.3 — Public Beta**
 
-[![Chromium](https://img.shields.io/badge/Скачать-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-chromium-v0.9.2.zip)
-[![Firefox](https://img.shields.io/badge/Скачать-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-firefox-v0.9.2.zip)
+[![Chromium](https://img.shields.io/badge/Скачать-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip)
+[![Firefox](https://img.shields.io/badge/Скачать-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip)
 
-[Инструкция по установке](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.2)
+[Инструкция по установке](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.3)
 
-Ручная установка бета-версии. Firefox: временная установка до перезапуска.
+Ручная установка бета-версии. Заполнение в один клик без дополнительного подтверждения. Повторное тестирование в браузерах не завершено. Firefox: временная установка до перезапуска.
 
 Репозиторий предназначен для распространения и документации.
 
