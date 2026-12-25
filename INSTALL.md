@@ -1,10 +1,10 @@
-# AutoAuth 0.9.2 — Installation / Установка
+# AutoAuth 0.9.3 — Installation / Установка
 
 [English](#english) · [Русский](#русский)
 
-- [Chromium ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-chromium-v0.9.2.zip)
-- [Firefox ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/AutoAuth-firefox-v0.9.2.zip)
-- [SHA256SUMS.txt](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.2/SHA256SUMS.txt)
+- [Chromium ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip)
+- [Firefox ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip)
+- [SHA256SUMS.txt](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/SHA256SUMS.txt)
 
 ## Русский
 
@@ -40,7 +40,7 @@
 
 В Edge переключатель режима разработчика может находиться слева; в Opera и Vivaldi — в верхней части страницы. Названия кнопок зависят от языка и версии браузера.
 
-Opera проверялась на предыдущей версии AutoAuth. Совместимость 0.9.2 с Opera GX, Edge, Brave, Vivaldi и отдельным Chromium пока не подтверждена. Используйте актуальный браузер с поддержкой необходимых API Manifest V3.
+Opera проверялась на предыдущей версии AutoAuth. Совместимость 0.9.3 с Opera GX, Edge, Brave, Vivaldi и отдельным Chromium пока не подтверждена. Используйте актуальный браузер с поддержкой необходимых API Manifest V3.
 
 ### Яндекс Браузер
 
@@ -70,8 +70,10 @@ Opera проверялась на предыдущей версии AutoAuth. С
 
 1. Откройте AutoAuth и добавьте аккаунт: название, логин и пароль.
 2. Сохраните аккаунт и откройте нужный сайт.
-3. Выберите аккаунт в AutoAuth и проверьте адрес назначения.
-4. Подтвердите заполнение. Для HTML-форм отправьте форму самостоятельно.
+3. Откройте AutoAuth и проверьте адрес назначения и предупреждение HTTP до выбора аккаунта.
+4. Нажмите на аккаунт: заполнение выполняется без дополнительного подтверждения. HTML-форму отправьте самостоятельно.
+
+Если адрес не отображается или браузер показывает страницу ошибки, откройте рабочую страницу авторизации и заново откройте AutoAuth.
 
 ### Обновление и переход в магазин
 
@@ -115,7 +117,7 @@ Use the same Chromium ZIP for these desktop browsers.
 
 In Edge the developer toggle may be in the sidebar; in Opera and Vivaldi it is typically near the top. Labels may vary by version and language.
 
-Opera was tested with an earlier AutoAuth version. AutoAuth 0.9.2 compatibility with Opera GX, Edge, Brave, Vivaldi and standalone Chromium has not been verified. Use an up-to-date browser with the required Manifest V3 APIs.
+Opera was tested with an earlier AutoAuth version. AutoAuth 0.9.3 compatibility with Opera GX, Edge, Brave, Vivaldi and standalone Chromium has not been verified. Use an up-to-date browser with the required Manifest V3 APIs.
 
 ### Yandex Browser
 
@@ -145,8 +147,10 @@ This is a temporary test installation, removed when Firefox restarts. Wait for a
 
 1. Open AutoAuth and add an account with a name, username and password.
 2. Save it and open the intended website.
-3. Select the account and verify the destination.
-4. Confirm autofill. Submit HTML forms yourself.
+3. Open AutoAuth and verify the destination and HTTP warning before selecting an account.
+4. Select the account to autofill without an additional confirmation. Submit HTML forms yourself.
+
+If no destination is shown or the browser displays an error page, open the working login page and reopen AutoAuth.
 
 ### Updating and switching to a store version
 
