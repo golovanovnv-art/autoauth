@@ -1,45 +1,60 @@
-<p align="center"><img src="assets/logo.svg" width="112" alt="AutoAuth"></p>
+<div align="center">
 
-<h1 align="center">AutoAuth</h1>
-<p align="center">One click. Any login.</p>
+<img src="assets/logo.svg" width="112" alt="AutoAuth">
 
-<p align="center">Freeware · Local storage · No ads</p>
+# AutoAuth
 
-Free browser extension for user-selected credential autofill. Developed by Nikpole.
+**One click. Any login.**
 
-[Русский](README_RU.md) · [Support](https://boosty.to/nikpole/donate)
+Free browser extension for websites, IP cameras and network devices.
 
-## Download AutoAuth
+<a href="README.md"><img src="https://img.shields.io/badge/English-4A65DB?style=for-the-badge" alt="English"></a> <a href="README_RU.md"><img src="https://img.shields.io/badge/%D0%A0%D1%83%D1%81%D1%81%D0%BA%D0%B8%D0%B9-64748B?style=for-the-badge" alt="Русский"></a>
 
-**v0.9.3 — Public Beta**
+[![Version](https://img.shields.io/github/v/release/golovanovnv-art/autoauth?include_prereleases&sort=semver&color=4A65DB)](https://github.com/golovanovnv-art/autoauth/releases)
+[![Downloads](https://img.shields.io/github/downloads/golovanovnv-art/autoauth/total?color=4A65DB)](https://github.com/golovanovnv-art/autoauth/releases)
+[![Freeware](https://img.shields.io/badge/License-Freeware-64748B)](LICENSE)
 
-[![Chromium](https://img.shields.io/badge/Download-Chromium-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip)
-[![Firefox](https://img.shields.io/badge/Download-Firefox-4A65DB?style=for-the-badge)](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip)
+<a href="https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip"><img src="https://img.shields.io/badge/Download%20Chromium-4A65DB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Download Chromium"></a>
+<a href="https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip"><img src="https://img.shields.io/badge/Download%20Firefox-E66000?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Download Firefox"></a>
 
-[Installation guide](INSTALL.md) · [SHA-256](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/SHA256SUMS.txt) · [Release](https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.3)
+[Installation](INSTALL.md) · [Changelog](CHANGELOG.md) · [Feedback](https://github.com/golovanovnv-art/autoauth/issues) · [Boosty](https://boosty.to/nikpole/donate)
 
-Manual beta installation. One-click autofill without an extra confirmation. Browser regression testing is incomplete. Firefox: temporary installation until restart.
+</div>
 
-This repository is for distribution and documentation.
-
-Credentials are stored locally; local storage is not encrypted by AutoAuth. No cloud account is required.
-
-© 2026 Nikpole. All rights reserved. See LICENSE for distribution terms.
+---
 
 ## Features
 
-- User-selected HTML autofill and HTTP authentication.
-- Local accounts, groups, favorites and search.
-- Import/export and Russian/English interface.
+<table>
+<tr><td width="50%" valign="top"><b>⚡ One-click autofill</b><br>Choose an account to fill an HTML login form. You submit the form yourself.</td><td width="50%" valign="top"><b>🌐 HTTP authentication</b><br>Basic and Digest authentication for websites and network devices.</td></tr>
+<tr><td valign="top"><b>⭐ Account organization</b><br>Groups, favorites and quick search.</td><td valign="top"><b>📦 Backups</b><br>Import and export with optional password protection.</td></tr>
+<tr><td valign="top"><b>🔒 Local storage</b><br>No cloud account required.</td><td valign="top"><b>🌍 Two languages</b><br>English and Russian interface.</td></tr>
+</table>
 
-## Installation
+## Downloads
 
-[Step-by-step guide](INSTALL.md).
+**v0.9.3 — Public Beta**
 
-[License](LICENSE) · [Privacy draft](PRIVACY.md)
+| Platform | Download | Installation |
+| --- | --- | --- |
+| Chromium | [ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-chromium-v0.9.3.zip) | Manual |
+| Firefox | [ZIP](https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/AutoAuth-firefox-v0.9.3.zip) | Temporary, until restart |
+
+<a href="https://github.com/golovanovnv-art/autoauth/releases/download/v0.9.3/SHA256SUMS.txt"><img src="https://img.shields.io/badge/SHA256-64748B?style=for-the-badge" alt="SHA256"></a> <a href="https://github.com/golovanovnv-art/autoauth/releases/tag/v0.9.3"><img src="https://img.shields.io/badge/Release%20notes-4A65DB?style=for-the-badge" alt="Release notes"></a>
+
+> [!IMPORTANT]
+> This is a beta. Browser regression testing is incomplete. Check the destination before selecting an account. Local storage is not encrypted by AutoAuth.
+
+## Documentation
+
+[Installation guide](INSTALL.md) · [Privacy policy (draft)](PRIVACY.md) · [License](LICENSE) · [Security](SECURITY.md)
 
 ## Support development
 
-AutoAuth is free for personal and business use. Donations are entirely optional and do not unlock features or affect access to updates.
+AutoAuth is free for personal and business use. Donations are optional and do not affect features or updates.
 
-[Support Nikpole on Boosty](https://boosty.to/nikpole/donate)
+<a href="https://boosty.to/nikpole/donate"><img src="https://img.shields.io/badge/Support%20on%20Boosty-F15F2C?style=for-the-badge&logo=boosty&logoColor=white" alt="Support on Boosty"></a>
+
+---
+
+<div align="center"><sub>AutoAuth · Nikpole · © 2026 · All rights reserved. Distribution and documentation repository.</sub></div>
